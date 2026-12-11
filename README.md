@@ -23,22 +23,22 @@ a "Barometer not available" screen.
 **Monitoring**
 - Background sampling every 5, 15, 30 or 60 minutes by a small foreground service (shows an ongoing notification, can be turned off in Settings) with a WorkManager fallback.
 - Units: hPa, mbar, inHg, mmHg.
-- Readings are stored in a local Room database and removed after 30 days.
+- Readings are stored in a local Room database and kept for one year. Marks are never deleted.
 
 **Graph**
-- Time ranges: 1h, 3h, 6h, 12h, 24h, 48h, 7d.
+- Time ranges: 1h, 3h, 6h, 12h, 24h, 48h, 7d, 30d, 1y (long ranges are averaged for speed).
 - Pinch to zoom, drag to pan, tap to inspect an exact time and value.
-- The line is split into segments at every rise/fall turning point. Rising is red, falling is blue.
+- The line is split into segments wherever the direction or the rate changes, even when it keeps rising or falling. Rising is red, falling is blue.
 - Each segment shows its rate in the centre: 🔥 for a positive rate, ❄️ for a negative one.
 - **Add mark** button records a timestamped mark (with an optional note, such as "headache") and the pressure
-  at that moment. Marks show as dashed lines on the graph and can be deleted.
+  at that moment, plus the temperature (ambient sensor if the phone has one, otherwise battery temperature). Marks show as stars on the graph line and can be deleted.
 
 **Widget** (resizable, default 4x3)
 - Current pressure, unit, trend, last-updated time and a refresh button.
 - Graph with axes, values, units, segment rates, marks and the same colours as the app.
 - Strong rises and drops (those that would trigger your alert) are highlighted.
 - The latest reading sits at 3/4 of the x axis, with empty room on the right.
-- 1h / 3h / 6h / 12h / 24h buttons on the widget itself.
+- 1h / 3h / 6h / 12h / 24h / 30d / 1y buttons on the widget itself.
 - Background colour (presets or custom RGB) and opacity in Settings.
 
 **Alerts**
