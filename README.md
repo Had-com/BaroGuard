@@ -26,7 +26,7 @@ a "Barometer not available" screen.
 - Readings are stored in a local Room database and kept for one year. Marks are never deleted.
 
 **Graph**
-- Time ranges: 1h, 3h, 6h, 12h, 24h, 48h, 7d, 30d, 1y (long ranges are averaged for speed).
+- Time ranges: 1h, 3h, 6h, 12h, 24h, 48h, 7d, 30d, 3m, 6m, 1y (long ranges are averaged for speed).
 - Pinch to zoom, drag to pan, tap to inspect an exact time and value.
 - The line is split into segments wherever the direction or the rate changes, even when it keeps rising or falling. Rising is red, falling is blue.
 - Each segment shows its rate in the centre: 🔥 for a positive rate, ❄️ for a negative one.
@@ -38,7 +38,7 @@ a "Barometer not available" screen.
 - Graph with axes, values, units, segment rates, marks and the same colours as the app.
 - Strong rises and drops (those that would trigger your alert) are highlighted.
 - The latest reading sits at 3/4 of the x axis, with empty room on the right.
-- 1h / 3h / 6h / 12h / 24h / 30d / 1y buttons on the widget itself.
+- 1h / 3h / 6h / 12h / 24h / 30d / 3m / 6m / 1y buttons on the widget itself.
 - Background colour (presets or custom RGB) and opacity in Settings.
 
 **Alerts**
